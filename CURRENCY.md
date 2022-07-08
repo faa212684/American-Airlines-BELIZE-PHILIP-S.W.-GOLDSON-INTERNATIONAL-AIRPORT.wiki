@@ -1,1 +1,1 @@
-###, ###, ### ##[CURRENCY CONVERSION]
+###, ###, ### ##[CURRENCY CONVERSION] AND [EXPENSES]
